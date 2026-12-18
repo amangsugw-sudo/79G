@@ -1,1 +1,93 @@
-
+<!DOCTYPE html>  <html lang="pt-BR">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>79G - Jogos Online</title>  
+<style>  
+*{box-sizing:border-box;margin:0;padding:0}  
+body{  
+font-family:Arial,sans-serif;  
+background:#09091b;  
+color:white;  
+}  
+header{  
+background:#15132f;  
+padding:20px;  
+display:flex;  
+justify-content:space-between;  
+align-items:center;  
+}  
+.logo{  
+font-size:30px;  
+font-weight:bold;  
+color:#a78bfa;  
+}  
+nav a{  
+color:white;  
+text-decoration:none;  
+margin-left:15px;  
+}  
+.hero{  
+text-align:center;  
+padding:65px 20px;  
+background:linear-gradient(135deg,#25115c,#092c65);  
+}  
+.hero h1{font-size:38px;margin-bottom:15px}  
+.hero p{color:#d6d4ff;margin-bottom:25px}  
+.hero button{  
+background:#8b5cf6;  
+border:0;  
+padding:14px 28px;  
+border-radius:10px;  
+color:white;  
+font-weight:bold;  
+}  
+main{padding:30px 20px}  
+h2{margin-bottom:20px;color:#b9a3ff}  
+.games{  
+display:grid;  
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));  
+gap:15px;  
+}  
+.game{  
+background:#191933;  
+padding:25px 12px;  
+border-radius:15px;  
+text-align:center;  
+border:1px solid #34305e;  
+}  
+.game span{font-size:38px}  
+.game h3{margin-top:12px;font-size:16px}  
+footer{  
+text-align:center;  
+padding:25px;  
+color:#aaa;  
+}  
+</style>  
+</head>  
+<body>  
+<header>  
+<div class="logo">79G</div>  
+<nav>  
+<a href="#">Início</a>  
+<a href="#jogos">Jogos</a>  
+</nav>  
+</header>  <section class="hero">  
+<h1>Bem-vindo ao 79G!</h1>  
+<p>Seu espaço de entretenimento e diversão.</p>  
+<button onclick="document.getElementById('jogos').scrollIntoView({behavior:'smooth'})">  
+Explorar jogos  
+</button>  
+</section>  <main id="jogos">  
+<h2>🎮 Jogos em destaque</h2>  
+<div class="games">  
+<div class="game"><span>🎯</span><h3>Jogo de Alvo</h3></div>  
+<div class="game"><span>🧩</span><h3>Quebra-cabeça</h3></div>  
+<div class="game"><span>🚀</span><h3>Aventura Espacial</h3></div>  
+<div class="game"><span>🏆</span><h3>Desafios</h3></div>  
+</div>  
+</main>  <footer>  
+79G.com © 2026 - Plataforma demonstrativa  
+</footer>  
+</body>  
+</html>  
